@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Villa 南千歳">
-  <!-- ロゴのステンドグラスのアーチを、16pxでも読めるよう大きめのタイルで簡略化したマーク -->
-  <rect width="64" height="64" rx="10" fill="#fbf4e9"/>
-  <clipPath id="arch"><path d="M8 49 A24 24 0 0 1 56 49 Z"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- ロゴのステンドグラスのアーチ。検索結果の丸い枠でも読めるよう中央に大きく配置 -->
+  <defs><clipPath id="arch"><path d="M6 46 A26 26 0 0 1 58 46 Z"/></clipPath></defs>
+  <rect width="64" height="64" rx="12" fill="#fbf4e9"/>
   <g clip-path="url(#arch)">
-    <rect x="8" y="25" width="48" height="24" fill="#fbf4e9"/>
-    <rect x="8"    y="25" width="11" height="11" fill="#efbc4c"/>
-    <rect x="20.5" y="25" width="11" height="11" fill="#4fa2d8"/>
-    <rect x="33"   y="25" width="11" height="11" fill="#de7429"/>
-    <rect x="45.5" y="25" width="11" height="11" fill="#4fa2d8"/>
-    <rect x="8"    y="37.5" width="11"   height="12" fill="#4fa2d8"/>
-    <rect x="20.5" y="37.5" width="23.5" height="12" fill="#1b4c96"/>
-    <rect x="45.5" y="37.5" width="11"   height="12" fill="#efbc4c"/>
+    <rect x="6" y="19" width="52" height="27" fill="#fbf4e9"/>
+    <rect x="6"    y="19"   width="12"   height="14.2" fill="#efbc4c"/>
+    <rect x="19.6" y="19"   width="12"   height="14.2" fill="#4fa2d8"/>
+    <rect x="33.2" y="19"   width="12"   height="14.2" fill="#de7429"/>
+    <rect x="46.8" y="19"   width="11.2" height="14.2" fill="#4fa2d8"/>
+    <rect x="6"    y="34.8" width="12"   height="11.2" fill="#4fa2d8"/>
+    <rect x="19.6" y="34.8" width="25.6" height="11.2" fill="#1b4c96"/>
+    <rect x="46.8" y="34.8" width="11.2" height="11.2" fill="#efbc4c"/>
   </g>
-  <path d="M8 49 A24 24 0 0 1 56 49 Z" fill="none" stroke="#b4432f" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M6 46 A26 26 0 0 1 58 46 Z" fill="none" stroke="#b4432f" stroke-width="2.6" stroke-linejoin="round"/>
 </svg>
