@@ -302,3 +302,81 @@
   @media (max-width:420px){ .cta-long{display:none} .cta-short{display:inline} }
   .photo-credit{margin-top:12px;font-size:11px;line-height:1.7;color:var(--ink-soft);text-align:right}
   .photo-credit a{color:inherit}
+
+/* ==== 2026-12 デザイン案（design-proposal ブランチ） ==== */
+/* A. ファーストビュー：リビング写真を全面に、ステンドグラスの光がゆらぐ */
+.hero-v2{position:relative;padding:0;min-height:min(calc(100svh - 62px),860px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;object-position:62% 40%;z-index:-3;animation:kenburns 24s ease-out both}
+@keyframes kenburns{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-v2::before{content:"";position:absolute;inset:0;z-index:-2;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--cream) 94%,transparent) 0%,color-mix(in srgb,var(--cream) 80%,transparent) 36%,transparent 66%)}
+.hero-glow{position:absolute;inset:0;z-index:-1;pointer-events:none;mix-blend-mode:screen}
+.hero-glow i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.0;animation:glow 9s ease-in-out infinite}
+.hero-glow i:nth-child(1){width:26vw;height:26vw;right:6vw;top:4vh;background:var(--brick);animation-delay:0s}
+.hero-glow i:nth-child(2){width:20vw;height:20vw;right:22vw;top:18vh;background:var(--sky);animation-delay:3s}
+.hero-glow i:nth-child(3){width:18vw;height:18vw;right:2vw;top:30vh;background:var(--gold);animation-delay:6s}
+@keyframes glow{0%,100%{opacity:0;transform:translateY(0)}50%{opacity:.38;transform:translateY(16px)}}
+.hero-inner{padding-block:clamp(36px,6vw,72px)}
+.hero-card{max-width:540px}
+.hero-v2 .hero-logo{width:min(150px,34vw);margin-bottom:14px}
+.hero-v2 .lead{text-shadow:0 0 18px var(--cream)}
+.hero-v2 .facts{background:color-mix(in srgb,var(--paper) 70%,transparent);backdrop-filter:blur(6px);border-radius:4px}
+.scroll-cue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid color-mix(in srgb,var(--paper) 85%,transparent);border-radius:14px}
+.scroll-cue span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--paper);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+@media (max-width:860px){
+  .hero-v2{display:block;min-height:0;background:var(--cream)}
+  .hero-bg{position:relative;height:52svh!important;z-index:0}
+  .hero-v2::before{display:none}
+  .hero-glow{height:52svh;z-index:1}
+  .hero-inner{position:relative;z-index:2;margin-top:-70px;padding-top:0}
+  .hero-card{background:var(--cream);border-radius:20px 20px 0 0;padding:26px 20px 0;margin-inline:-20px;max-width:none}
+  .hero-v2 .hero-logo{position:absolute;right:16px;top:-56px;width:96px;background:var(--cream);border-radius:50%;padding:12px;box-shadow:var(--shadow);margin:0}
+  .scroll-cue{display:none}
+}
+
+/* B. スクロールでふわっと表示（JSが無い環境では常に表示） */
+html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
+
+/* C. 写真ギャラリー：ホバーで拡大＋クリックで大きく見る */
+.gallery figure{cursor:zoom-in}
+.gallery img{transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.06)}
+.lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh;overflow:visible}
+.lb::backdrop{background:rgba(25,15,10,.86);backdrop-filter:blur(4px)}
+.lb img{max-height:84vh;width:auto;max-width:100%;border-radius:4px;margin-inline:auto}
+.lb p{margin:10px 0 0;text-align:center;color:#fbf4e9;font-size:13px;letter-spacing:.12em}
+.lb-close{position:absolute;right:-6px;top:-44px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-size:22px;cursor:pointer}
+
+/* D. 評価をリングで大きく */
+.review-hero{display:flex;align-items:center;gap:clamp(20px,4vw,44px);margin-top:28px;flex-wrap:wrap}
+.ring{--v:91;width:150px;height:150px;border-radius:50%;display:grid;place-content:center;text-align:center;position:relative;
+  background:conic-gradient(var(--brick) calc(var(--p,var(--v))*1%),var(--line) 0)}
+.ring::before{content:"";position:absolute;inset:12px;border-radius:50%;background:var(--cream-2)}
+.ring b,.ring span{position:relative;line-height:1}
+.ring b{font-family:var(--latin);font-size:46px;font-weight:600;color:var(--brick)}
+.ring span{font-size:12px;letter-spacing:.1em;color:var(--ink-soft);margin-top:4px}
+.review-big{margin:0;font-family:var(--jp-display);font-size:clamp(18px,2.4vw,24px);letter-spacing:.05em}
+.review-big strong{color:var(--brick);font-family:var(--latin);font-size:1.4em}
+.review-sub{margin:6px 0 0;font-size:14.5px;color:var(--ink-soft)}
+
+/* E. スマホ：画面下に予約ボタンを常に表示 */
+.float-cta{display:none}
+@media (max-width:760px){
+  .float-cta{display:block;position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:60;
+    text-align:center;text-decoration:none;background:var(--brick);color:#fffdf9;border-radius:999px;padding:14px;font-size:15px;letter-spacing:.1em;
+    box-shadow:0 10px 28px -8px rgba(90,30,15,.6);transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+  .float-cta.show{transform:none}
+  footer{padding-bottom:96px}
+}
+
+/* F. 区切りのステンドグラス罫を、光が流れるように */
+.mosaic{background-size:170px 100%;animation:mosaic-flow 30s linear infinite}
+@keyframes mosaic-flow{to{background-position:170px 0}}
+.hero-v2 h1{font-size:clamp(26px,3.3vw,38px);line-height:1.6}
+.hero-v2 .lead{font-size:14.5px;margin-top:14px}
+.hero-v2 .facts{margin-top:18px}
+.hero-v2 .hero-actions{margin-top:20px}
+@media (min-width:861px){.hero-v2 .hero-logo{width:118px;margin-bottom:8px}}
+@media (max-width:860px){.hero-v2 .hero-logo{top:-112px;width:92px}}

@@ -34,7 +34,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Yellowtail&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261227c">
+<script src="/assets/site.js" defer></script>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="preload" as="image" href="/images/hero_arch.jpg" fetchpriority="high">
 
 <script type="application/ld+json">
@@ -165,38 +167,35 @@
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="rise">
+  <section class="hero hero-v2">
+    <img class="hero-bg" src="/images/living_wide.jpg" width="2000" height="1331" fetchpriority="high" alt="半円のステンドグラス窓とソファ・大画面テレビのあるVilla南千歳の2階リビング">
+    <div class="hero-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap hero-inner">
+      <div class="hero-card rise">
         <img class="hero-logo" src="/images/logo.png" width="407" height="450" alt="Villa 南千歳 ロゴ　長野に集まる、という旅。">
         <h1><span class="h1-kicker">長野駅から徒歩7分・一棟貸しの宿 Villa南千歳</span>赤レンガと<br>ステンドグラスの<br>街なかヴィラ</h1>
         <p class="en" lang="en">A City Villa of Red Brick and Stained Glass</p>
         <p class="lead">長野市南千歳。長野駅善光寺口から徒歩7分。95㎡の一棟をまるごと貸し切って、最大9名でひとつの場所に集まれる。街のにぎわいを身近に感じながら、自分たちらしく過ごせるプライベートヴィラです。</p>
         <div class="facts">
-          <div class="fact"><b>7</b><span>分 ／ 長野駅善光寺口</span></div>
-          <div class="fact"><b>9</b><span>名まで ／ 一棟貸し</span></div>
-          <div class="fact"><b>95</b><span>㎡ ／ 2フロア</span></div>
-          <div class="fact"><b>9.1</b><span>Booking.com 評価</span></div>
+          <div class="fact"><b data-count="7">7</b><span>分 ／ 長野駅善光寺口</span></div>
+          <div class="fact"><b data-count="9">9</b><span>名まで ／ 一棟貸し</span></div>
+          <div class="fact"><b data-count="95">95</b><span>㎡ ／ 2フロア</span></div>
+          <div class="fact"><b data-count="9.1">9.1</b><span>Booking.com 評価</span></div>
         </div>
         <div class="hero-actions">
           <a class="btn btn-solid" href="https://www.chillnn.com/1a0c30f006511b" target="_blank" rel="noopener">空室・料金を見る</a>
           <a class="btn btn-ghost" href="#rooms">館内を見る</a>
         </div>
       </div>
-      <figure class="hero-figure rise rise-2" style="margin:0">
-        <div class="arch"><img src="/images/hero_arch.jpg" width="1024" height="683" fetchpriority="high" alt="Villa南千歳の2階リビング。壁にはめ込まれた半円のステンドグラス窓"></div>
-        <figcaption>2F リビングのアーチ窓</figcaption>
-      </figure>
     </div>
+    <a class="scroll-cue" href="#concept" aria-label="下へスクロール"><span></span></a>
   </section>
-
-  <img class="banner" src="/images/living_wide.jpg" width="2000" height="1331" alt="半円のステンドグラス窓とソファ・大画面テレビのあるVilla南千歳の2階リビング">
 
   <hr class="mosaic" aria-hidden="true">
 
   <section class="concept" id="concept">
     <div class="wrap">
-      <div class="concept-grid">
+      <div class="concept-grid reveal">
         <div>
           <p class="eyebrow">Concept</p>
           <h2 class="sec-title">長野での一日を、<br>ゆるやかにつなぐ。</h2>
@@ -206,7 +205,7 @@
         <img class="house" src="/images/exterior.jpg" width="643" height="551" loading="lazy" decoding="async" alt="Villa南千歳の赤レンガの外観。石畳のアプローチが玄関へ続く">
       </div>
 
-      <div class="materials">
+      <div class="materials reveal">
         <figure class="material">
           <img src="/images/exterior_photo.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="長野市の街なかに建つ赤レンガ造りの外観">
           <span>Red Brick</span>
@@ -228,7 +227,7 @@
       <p class="eyebrow">Two Reasons</p>
       <h2 class="sec-title">「駅近」と「大人数で泊まれる一棟貸し」。<br>その両方を。</h2>
       <p class="sec-lead">新幹線で長野駅に着いたら、車を使わずそのまま歩いて到着。周辺には飲食店が多く、信州の郷土料理や地酒を楽しんだあとも、歩いて宿へ戻れます。</p>
-      <div class="two-grid">
+      <div class="two-grid reveal">
         <div class="point">
           <h3>長野駅善光寺口から徒歩7分</h3>
           <p>県外からのお客様はもちろん、海外からのお客様にも便利な立地。善光寺観光をはじめ、戸隠・小布施など長野県北部を巡る旅の拠点としても使えます。</p>
@@ -277,7 +276,7 @@
       <p class="sec-lead">1階に寝室とバスルーム、2階にリビング・ダイニングとキッチン。グループでも、世代が違っても、距離を取りながら一緒に過ごせます。</p>
       <p style="margin-top:20px"><span class="capacity">最大9名まで宿泊可能／寝室3室</span></p>
 
-      <div class="plan-grid">
+      <div class="plan-grid reveal">
         <div class="plan">
           <h3>1F</h3>
           <img src="/images/plan1f.jpg" width="559" height="809" loading="lazy" decoding="async" alt="1階の間取り図。ダブルベッド2台の寝室、シングルベッドの寝室、バス・洗面・トイレ、玄関、ウッドデッキ">
@@ -299,7 +298,7 @@
         </div>
       </div>
 
-      <div class="gallery">
+      <div class="gallery reveal">
         <figure class="wide"><img src="/images/living.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="大画面テレビとソファのあるリビング"><figcaption>2F リビング</figcaption></figure>
         <figure><img src="/images/bed1.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="ベッド2台を並べた寝室"><figcaption>寝室</figcaption></figure>
         <figure><img src="/images/bed2.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="木の腰壁が落ち着く寝室"><figcaption>寝室</figcaption></figure>
@@ -338,7 +337,7 @@
         <span class="perfect-script" lang="en">Perfect For</span>
         <h2 class="sec-lead" style="margin:0;font-size:16px;font-family:var(--jp-body);font-weight:400">こんな滞在に向いています。</h2>
       </div>
-      <div class="uses">
+      <div class="uses reveal">
         <div class="use">家族や親族で楽しむ長野旅行</div>
         <div class="use">友人同士や女子旅での滞在</div>
         <div class="use">海外からの家族・グループ旅行</div>
@@ -351,8 +350,11 @@
     <div class="wrap">
       <p class="eyebrow">Guest Reviews</p>
       <h2 class="sec-title">泊まった方からの評価</h2>
-      <div class="score-row">
-        <div class="score total"><b>9.1</b><span>総合</span></div>
+      <div class="review-hero">
+        <div class="ring" style="--v:91" role="img" aria-label="総合評価 10点中9.1点"><b data-count="9.1">9.1</b><span>/ 10</span></div>
+        <div><p class="review-big">Booking.com 総合評価 <strong>9.1</strong></p><p class="review-sub">「スタッフ」「Wi-Fi」は満点の10。駅近の立地も9.6と高評価です。</p></div>
+      </div>
+      <div class="score-row reveal">
         <div class="score"><b>9.6</b><span>ロケーション</span></div>
         <div class="score"><b>10</b><span>スタッフ</span></div>
         <div class="score"><b>9.3</b><span>清潔さ</span></div>
@@ -368,7 +370,7 @@
       <p class="eyebrow">Explore Nagano</p>
       <h2 class="sec-title">善光寺・戸隠・野尻湖へ。<br>街も、文化も、自然も。</h2>
       <p class="explore-lead">善光寺や長野駅周辺の街歩きから、少し足を延ばして、戸隠や野尻湖、小布施まで。Villa南千歳を拠点にすれば、街も、文化も、自然も、その日の気分に合わせて長野を楽しめます。</p>
-      <div class="spots">
+      <div class="spots reveal">
         <div class="spot"><figure><img src="/images/nagano1.jpg" width="900" height="954" loading="lazy" decoding="async" alt="善光寺本堂の大屋根と正面"><figcaption>善光寺</figcaption></figure></div>
         <div class="spot"><figure><img src="/images/nagano2.jpg" width="900" height="954" loading="lazy" decoding="async" alt="戸隠神社奥社参道の杉並木"><figcaption>戸隠</figcaption></figure></div>
         <div class="spot"><figure><img src="/images/nagano3.jpg" width="900" height="954" loading="lazy" decoding="async" alt="野尻湖と黒姫山"><figcaption>野尻湖</figcaption></figure></div>
@@ -386,7 +388,7 @@
     <div class="wrap">
       <p class="eyebrow">Access</p>
       <h2 class="sec-title">アクセス｜長野駅善光寺口から徒歩約7分</h2>
-      <div class="access-grid">
+      <div class="access-grid reveal">
         <figure class="access-map">
           <img src="/images/access_map.jpg" width="1380" height="930" loading="lazy" decoding="async" alt="アクセスマップ。長野駅からTOiGO方面へ。長野リンデンプラザホテルの向かいにVilla南千歳、近くにセブンイレブンとコインパーキング">
         </figure>
@@ -409,7 +411,7 @@
     <div class="wrap">
       <p class="eyebrow">FAQ</p>
       <h2 class="sec-title">よくある質問</h2>
-      <div class="faq-list">
+      <div class="faq-list reveal">
         <details open><summary>長野駅からVilla南千歳までどのくらいですか？</summary><p>JR長野駅の善光寺口から徒歩約7分です。長野リンデンプラザホテルが目印です。新幹線で到着したら、車を使わずにそのまま歩いてお越しいただけます。</p></details>
         <details><summary>何名まで泊まれますか？</summary><p>一棟まるごとの貸切で、最大9名までご宿泊いただけます。95㎡・2フロアに寝室が3室あり、家族・親族やグループでひとつの場所に集まって過ごせます。</p></details>
         <details><summary>駐車場はありますか？</summary><p>近隣にコインパーキングが複数あります。お車でもお越しいただけます。</p></details>
@@ -483,6 +485,12 @@
     </div>
   </section>
 </main>
+
+<dialog class="lb" aria-label="写真の拡大表示">
+  <button class="lb-close" type="button" aria-label="閉じる">×</button>
+  <img alt=""><p></p>
+</dialog>
+<a class="float-cta" href="https://www.chillnn.com/1a0c30f006511b" target="_blank" rel="noopener">空室・料金を見る</a>
 
 <footer>
   <div class="wrap foot-in">
