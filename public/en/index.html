@@ -34,7 +34,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Yellowtail&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261227c">
+<script src="/assets/site.js" defer></script>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="preload" as="image" href="/images/hero_arch.jpg" fetchpriority="high">
 <style>
   /* English copy reads better slightly tighter */
@@ -129,37 +131,34 @@
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="rise">
+  <section class="hero hero-v2">
+    <img class="hero-bg" src="/images/living_wide.jpg" width="2000" height="1331" fetchpriority="high" alt="Upstairs living room with a half-round stained glass window, sofa and large TV">
+    <div class="hero-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap hero-inner">
+      <div class="hero-card rise">
         <img class="hero-logo" src="/images/logo.png" width="407" height="450" alt="Villa Minamichitose logo">
         <h1><span class="h1-kicker">Private house rental · 7 min walk from Nagano Station</span>A City Villa of Red Brick and Stained Glass</h1>
         <p class="lead">Minamichitose, Nagano City. Seven minutes on foot from the Zenkoji Exit of JR Nagano Station. Rent the whole 95㎡ house and bring up to 9 people together under one roof — a private villa where you can feel the life of the city and spend your time your own way.</p>
         <div class="facts">
-          <div class="fact"><b>7</b><span>min walk / Nagano Sta.</span></div>
-          <div class="fact"><b>9</b><span>guests max / whole house</span></div>
-          <div class="fact"><b>95</b><span>㎡ / 2 floors</span></div>
-          <div class="fact"><b>9.1</b><span>Booking.com rating</span></div>
+          <div class="fact"><b data-count="7">7</b><span>min walk / Nagano Sta.</span></div>
+          <div class="fact"><b data-count="9">9</b><span>guests max / whole house</span></div>
+          <div class="fact"><b data-count="95">95</b><span>㎡ / 2 floors</span></div>
+          <div class="fact"><b data-count="9.1">9.1</b><span>Booking.com rating</span></div>
         </div>
         <div class="hero-actions">
           <a class="btn btn-solid" href="https://www.chillnn.com/1a0c30f006511b" target="_blank" rel="noopener">Check availability &amp; rates</a>
           <a class="btn btn-ghost" href="#rooms">See the rooms</a>
         </div>
       </div>
-      <figure class="hero-figure rise rise-2" style="margin:0">
-        <div class="arch"><img src="/images/hero_arch.jpg" width="1024" height="683" fetchpriority="high" alt="Half-round stained glass window in the upstairs living room"></div>
-        <figcaption>Arched window, 2F living room</figcaption>
-      </figure>
     </div>
+    <a class="scroll-cue" href="#concept" aria-label="Scroll down"><span></span></a>
   </section>
-
-  <img class="banner" src="/images/living_wide.jpg" width="2000" height="1331" alt="Upstairs living room with a half-round stained glass window, sofa and large TV">
 
   <hr class="mosaic" aria-hidden="true">
 
   <section class="concept" id="concept">
     <div class="wrap">
-      <div class="concept-grid">
+      <div class="concept-grid reveal">
         <div>
           <p class="eyebrow">Concept</p>
           <h2 class="sec-title">Linking your days in Nagano, at your own pace.</h2>
@@ -168,7 +167,7 @@
         </div>
         <img class="house" src="/images/exterior.jpg" width="643" height="551" loading="lazy" decoding="async" alt="Red-brick exterior with a stone path leading to the entrance">
       </div>
-      <div class="materials">
+      <div class="materials reveal">
         <figure class="material"><img src="/images/exterior_photo.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="Red-brick facade in central Nagano"><span>Red Brick</span></figure>
         <figure class="material"><img src="/images/glass_art.jpg" width="512" height="768" loading="lazy" decoding="async" alt="Stained glass panel"><span>Stained Glass</span></figure>
         <figure class="material"><img src="/images/dining.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="Tableware on a wooden dining table"><span>Warm Wood</span></figure>
@@ -181,7 +180,7 @@
       <p class="eyebrow">Two Reasons</p>
       <h2 class="sec-title">Close to the station, and a whole house for a group. Both.</h2>
       <p class="sec-lead">Arrive at Nagano Station by Shinkansen and simply walk over — no car needed. There are plenty of restaurants nearby, so after enjoying local Shinshu food and sake, you can walk back home.</p>
-      <div class="two-grid">
+      <div class="two-grid reveal">
         <div class="point">
           <h3>7 minutes on foot from the Zenkoji Exit</h3>
           <p>Convenient for travelers from across Japan and overseas. A base for Zenkoji Temple and for touring northern Nagano, including Togakushi and Obuse.</p>
@@ -220,7 +219,7 @@
       <h2 class="sec-title">95㎡ over two floors · sleeps up to 9</h2>
       <p class="sec-lead">Bedrooms and bathroom on the first floor; living, dining and kitchen on the second. Groups and different generations can be together while still having their own space.</p>
       <p style="margin-top:20px"><span class="capacity">Up to 9 guests / 3 bedrooms</span></p>
-      <div class="plan-grid">
+      <div class="plan-grid reveal">
         <div class="plan">
           <h3>1F</h3>
           <img src="/images/plan1f.jpg" width="559" height="809" loading="lazy" decoding="async" alt="First floor plan">
@@ -242,7 +241,7 @@
         </div>
       </div>
 
-      <div class="gallery">
+      <div class="gallery reveal">
         <figure class="wide"><img src="/images/living.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="Living room with TV and sofa"><figcaption>2F Living</figcaption></figure>
         <figure><img src="/images/bed1.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="Bedroom with two beds"><figcaption>Bedroom</figcaption></figure>
         <figure><img src="/images/bed2.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="Bedroom with wood paneling"><figcaption>Bedroom</figcaption></figure>
@@ -280,7 +279,7 @@
       <div class="perfect-head">
         <span class="perfect-script">Perfect For</span>
       </div>
-      <div class="uses">
+      <div class="uses reveal">
         <div class="use">Family and extended-family trips to Nagano</div>
         <div class="use">Trips with friends</div>
         <div class="use">Families and groups traveling from overseas</div>
@@ -293,8 +292,11 @@
     <div class="wrap">
       <p class="eyebrow">Guest Reviews</p>
       <h2 class="sec-title">What our guests say</h2>
-      <div class="score-row">
-        <div class="score total"><b>9.1</b><span>Overall</span></div>
+      <div class="review-hero">
+        <div class="ring" style="--v:91" role="img" aria-label="Overall rating 9.1 out of 10"><b data-count="9.1">9.1</b><span>/ 10</span></div>
+        <div><p class="review-big">Booking.com overall <strong>9.1</strong></p><p class="review-sub">Staff and Wi-Fi scored a perfect 10, and location 9.6.</p></div>
+      </div>
+      <div class="score-row reveal">
         <div class="score"><b>9.6</b><span>Location</span></div>
         <div class="score"><b>10</b><span>Staff</span></div>
         <div class="score"><b>9.3</b><span>Cleanliness</span></div>
@@ -310,7 +312,7 @@
       <p class="eyebrow">Explore Nagano</p>
       <h2 class="sec-title">Zenkoji, Togakushi, Lake Nojiri — city, culture and nature.</h2>
       <p class="explore-lead">From walking around Zenkoji Temple and Nagano Station to day trips to Togakushi, Lake Nojiri and Obuse. With Villa Minamichitose as your base, enjoy Nagano however you feel that day.</p>
-      <div class="spots">
+      <div class="spots reveal">
         <div class="spot"><figure><img src="/images/nagano1.jpg" width="900" height="954" loading="lazy" decoding="async" alt="Roof and facade of the Zenkoji main hall"><figcaption>Zenkoji Temple</figcaption></figure></div>
         <div class="spot"><figure><img src="/images/nagano2.jpg" width="900" height="954" loading="lazy" decoding="async" alt="Cedar avenue on the approach to Togakushi Shrine"><figcaption>Togakushi</figcaption></figure></div>
         <div class="spot"><figure><img src="/images/nagano3.jpg" width="900" height="954" loading="lazy" decoding="async" alt="Lake Nojiri and Mt. Kurohime"><figcaption>Lake Nojiri</figcaption></figure></div>
@@ -328,7 +330,7 @@
     <div class="wrap">
       <p class="eyebrow">Access</p>
       <h2 class="sec-title">About 7 minutes on foot from the Zenkoji Exit of Nagano Station</h2>
-      <div class="access-grid">
+      <div class="access-grid reveal">
         <figure class="access-map">
           <img src="/images/access_map.jpg" width="1380" height="930" loading="lazy" decoding="async" alt="Access map from Nagano Station. The villa is near the Nagano Linden Plaza Hotel, with a 7-Eleven and coin parking nearby.">
         </figure>
@@ -351,7 +353,7 @@
     <div class="wrap">
       <p class="eyebrow">FAQ</p>
       <h2 class="sec-title">Frequently asked questions</h2>
-      <div class="faq-list">
+      <div class="faq-list reveal">
         <details open><summary>How far is it from Nagano Station?</summary><p>About a 7-minute walk from the Zenkoji Exit of JR Nagano Station. Look for the Nagano Linden Plaza Hotel as a landmark. You can walk straight from the Shinkansen without a car.</p></details>
         <details><summary>How many guests can stay?</summary><p>Up to 9 guests. You rent the entire house: 95㎡ over two floors with 3 bedrooms.</p></details>
         <details><summary>Is there parking?</summary><p>There are several coin-operated parking lots nearby.</p></details>
@@ -393,6 +395,12 @@
     </div>
   </section>
 </main>
+
+<dialog class="lb" aria-label="Enlarged photo">
+  <button class="lb-close" type="button" aria-label="Close">×</button>
+  <img alt=""><p></p>
+</dialog>
+<a class="float-cta" href="https://www.chillnn.com/1a0c30f006511b" target="_blank" rel="noopener">Check availability</a>
 
 <footer>
   <div class="wrap foot-in">
